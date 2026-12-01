@@ -1,0 +1,77 @@
+{
+  "settings": {
+    "start_year": 2012,
+    "dte_max": 35,
+    "strike_band": 0.3,
+    "source": "https://github.com/lambdaclass/options_portfolio_backtester/releases/download/data-v1"
+  },
+  "T": {
+    "error": "HTTP Error 404: Not Found"
+  },
+  "PFE": {
+    "error": "HTTP Error 404: Not Found"
+  },
+  "CMCSA": {
+    "error": "HTTP Error 404: Not Found"
+  },
+  "SPY": {
+    "rows_in": 24681665,
+    "rows_kept": 7621504,
+    "files_mb": {
+      "opt_2012.csv.gz": 1.5,
+      "opt_2013.csv.gz": 2.7,
+      "opt_2014.csv.gz": 3.9,
+      "opt_2015.csv.gz": 4.8,
+      "opt_2016.csv.gz": 6.3,
+      "opt_2017.csv.gz": 6.6,
+      "opt_2018.csv.gz": 10.2,
+      "opt_2019.csv.gz": 10.6,
+      "opt_2020.csv.gz": 14.7,
+      "opt_2021.csv.gz": 16.0,
+      "opt_2022.csv.gz": 17.4,
+      "opt_2023.csv.gz": 13.6,
+      "opt_2024.csv.gz": 13.5,
+      "opt_2025.csv.gz": 15.5
+    }
+  },
+  "QQQ": {
+    "rows_in": 15345882,
+    "rows_kept": 5281762,
+    "files_mb": {
+      "opt_2012.csv.gz": 0.8,
+      "opt_2013.csv.gz": 1.5,
+      "opt_2014.csv.gz": 2.6,
+      "opt_2015.csv.gz": 3.0,
+      "opt_2016.csv.gz": 2.8,
+      "opt_2017.csv.gz": 3.0,
+      "opt_2018.csv.gz": 4.4,
+      "opt_2019.csv.gz": 4.6,
+      "opt_2020.csv.gz": 5.8,
+      "opt_2021.csv.gz": 11.8,
+      "opt_2022.csv.gz": 14.7,
+      "opt_2023.csv.gz": 12.5,
+      "opt_2024.csv.gz": 13.7,
+      "opt_2025.csv.gz": 14.2
+    }
+  },
+  "IWM": {
+    "rows_in": 13379573,
+    "rows_kept": 3561708,
+    "files_mb": {
+      "opt_2012.csv.gz": 0.9,
+      "opt_2013.csv.gz": 2.0,
+      "opt_2014.csv.gz": 2.9,
+      "opt_2015.csv.gz": 3.4,
+      "opt_2016.csv.gz": 3.4,
+      "opt_2017.csv.gz": 3.2,
+      "opt_2018.csv.gz": 3.7,
+      "opt_2019.csv.gz": 3.8,
+      "opt_2020.csv.gz": 4.2,
+      "opt_2021.csv.gz": 6.1,
+      "opt_2022.csv.gz": 9.1,
+      "opt_2023.csv.gz": 5.7,
+      "opt_2024.csv.gz": 7.2,
+      "opt_2025.csv.gz": 8.4
+    }
+  }
+}
